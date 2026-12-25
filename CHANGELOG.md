@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.6](https://github.com/compliance-framework/plugin-aws-eks/compare/v0.1.5...v0.1.6) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#53](https://github.com/compliance-framework/plugin-aws-eks/issues/53)) ([b9c9b88](https://github.com/compliance-framework/plugin-aws-eks/commit/b9c9b883575ae23907d940dc976a87c90376bafa))
+* **deps:** update aws-sdk-go-v2 monorepo ([#44](https://github.com/compliance-framework/plugin-aws-eks/issues/44)) ([f33a001](https://github.com/compliance-framework/plugin-aws-eks/commit/f33a001355aca35c27e2ad32c9933bb3b5e455aa))
+* **deps:** update aws-sdk-go-v2 monorepo ([#46](https://github.com/compliance-framework/plugin-aws-eks/issues/46)) ([7e17ee9](https://github.com/compliance-framework/plugin-aws-eks/commit/7e17ee949c0ca9118a359f76ce6d3c56fbe269cd))
+* **deps:** update aws-sdk-go-v2 monorepo ([#49](https://github.com/compliance-framework/plugin-aws-eks/issues/49)) ([6e0ae48](https://github.com/compliance-framework/plugin-aws-eks/commit/6e0ae48b38f61b15ef6e27e3a18f99cfdf33ab36))
+* **deps:** update aws-sdk-go-v2 monorepo ([#50](https://github.com/compliance-framework/plugin-aws-eks/issues/50)) ([40acc2f](https://github.com/compliance-framework/plugin-aws-eks/commit/40acc2feb6427dcb021a7551b40916fc511abd1a))
+* **deps:** update aws-sdk-go-v2 monorepo ([#51](https://github.com/compliance-framework/plugin-aws-eks/issues/51)) ([6e5bd8d](https://github.com/compliance-framework/plugin-aws-eks/commit/6e5bd8ddce10568c7c507997a1b009244feda386))
+* **deps:** update aws-sdk-go-v2 monorepo ([#52](https://github.com/compliance-framework/plugin-aws-eks/issues/52)) ([507dca8](https://github.com/compliance-framework/plugin-aws-eks/commit/507dca8a48672f16dfb69948e65e0e49aa46d4a8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#54](https://github.com/compliance-framework/plugin-aws-eks/issues/54)) ([df40b1c](https://github.com/compliance-framework/plugin-aws-eks/commit/df40b1cb846f0d3cd66c775a11dea4ebc38b55db))
+* **deps:** update aws-sdk-go-v2 monorepo ([#55](https://github.com/compliance-framework/plugin-aws-eks/issues/55)) ([ad3ea85](https://github.com/compliance-framework/plugin-aws-eks/commit/ad3ea85b52d5e8b014755786c709fd1485a6e0b2))
+* **deps:** update security fixes (gomod) [security] ([#48](https://github.com/compliance-framework/plugin-aws-eks/issues/48)) ([74b778d](https://github.com/compliance-framework/plugin-aws-eks/commit/74b778ddfb0445771a92336d0afeca7e8176ec24))
+
 ## [0.1.5](https://github.com/compliance-framework/plugin-aws-eks/compare/v0.1.4...v0.1.5) (2026-12-02)
 
 
